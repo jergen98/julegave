@@ -3,17 +3,17 @@ window.SPORSMAAL = [
   {
     tekst: "Hvilket land startet tradisjonen med juletre?",
     svar: ["Frankrike", "Polen", "Tyskalnd", "Finnland"],
-    riktig: 3,
+    riktig: 2,
   },
   {
     tekst: "Hvilken norsk forfatter skrev Snekker Andersen og Julenissen?",
     svar: ["Inger Hagerup", "André Bjerke", "Anne-Cath. Vestly", "Alf Prøysen"],
-    riktig: 4,
+    riktig: 3,
   },
   {
-    tekst: "Hva heter nissen i Norge som bor på låven?",
-    svar: ["Tomten", "Trollet", "Fjøsnissen", "Gnomen"],
-    riktig: 2,
+    tekst: "Hvor reiser familien til Kevin når de glemmer ham i Alene hjemme",
+    svar: ["Paris", "London", "Roma", "Syden"],
+    riktig: 0,
   },
 ];
 
