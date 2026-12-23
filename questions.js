@@ -2,7 +2,7 @@
 window.SPORSMAAL = [
   {
     tekst: "Hvilket land startet tradisjonen med juletre?",
-    svar: ["Frankrike", "Polen", "Tyskalnd", "Finnland"],
+    svar: ["Frankrike", "Polen", "Tyskland", "Finnland"],
     riktig: 2,
   },
   {
