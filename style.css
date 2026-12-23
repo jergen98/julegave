@@ -1,9 +1,10 @@
 * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
-html, body { margin: 0; height: 100%; }
+html { background: #0b1d3a; }
+html, body { margin: 0; min-height: 100%; }
 body {
   font-family: -apple-system, "Segoe UI", Roboto, Helvetica, sans-serif;
   color: #fff;
-  background: radial-gradient(circle at 20% 0%, #1b3b6f 0%, #0b1d3a 60%, #060f20 100%);
+  background: #0b1d3a radial-gradient(circle at 20% 0%, #1b3b6f 0%, #0b1d3a 60%, #060f20 100%) fixed;
   overflow: hidden;
 }
 #app {
@@ -47,7 +48,7 @@ p { margin: 0; color: #cfe0ff; line-height: 1.5; font-size: 17px; }
 @keyframes rist { 25% { transform: translateX(-8px); } 75% { transform: translateX(8px); } }
 .tilbake { min-height: 24px; text-align: center; color: #f4d35e; font-weight: 600; }
 
-.snow { position: fixed; inset: 0; z-index: 0; pointer-events: none; overflow: hidden; }
+.snow { position: fixed; top: 0; left: 0; width: 100%; height: 100lvh; z-index: 0; pointer-events: none; overflow: hidden; }
 .flak {
   position: absolute; top: -10px; color: #fff; opacity: .8;
   animation: fall linear infinite;
