@@ -1,14 +1,14 @@
 // Rediger spørsmålene her. "riktig" er indeksen (0-3) til riktig svar.
 window.SPORSMAAL = [
   {
-    tekst: "Hvilket dyr trekker julenissens slede?",
-    svar: ["Hester", "Reinsdyr", "Hunder", "Esler"],
-    riktig: 1,
+    tekst: "Hvilket land startet tradisjonen med juletre?",
+    svar: ["Frankrike", "Polen", "Tyskalnd", "Finnland"],
+    riktig: 3,
   },
   {
-    tekst: "Hvilken dag feirer vi julaften?",
-    svar: ["23. desember", "24. desember", "25. desember", "26. desember"],
-    riktig: 1,
+    tekst: "Hvilken norsk forfatter skrev Snekker Andersen og Julenissen?",
+    svar: ["Inger Hagerup", "André Bjerke", "Anne-Cath. Vestly", "Alf Prøysen"],
+    riktig: 4,
   },
   {
     tekst: "Hva heter nissen i Norge som bor på låven?",
